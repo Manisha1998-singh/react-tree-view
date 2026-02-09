@@ -1,0 +1,117 @@
+/* Node card */
+.tree-node {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  transition: box-shadow 0.2s ease;
+}
+
+.tree-node:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Left section: icon + label */
+.tree-node-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Icon circle */
+.node-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Folder / File colors */
+.node-folder {
+  background-color: #fef3c7; /* yellow */
+  color: #f59e0b;
+}
+
+.node-file {
+  background-color: #e5e7eb; /* gray */
+  color: #6b7280;
+}
+
+/* Label */
+.node-label {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Action buttons */
+.node-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.node-actions span {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.node-actions .edit {
+  background-color: #dbeafe;
+  color: #3b82f6;
+}
+.node-actions .edit:hover {
+  background-color: #bfdbfe;
+}
+
+.node-actions .delete {
+  background-color: #fee2e2;
+  color: #ef4444;
+}
+.node-actions .delete:hover {
+  background-color: #fecaca;
+}
+
+.node-actions .add {
+  background-color: #d1fae5;
+  color: #10b981;
+}
+.node-actions .add:hover {
+  background-color: #a7f3d0;
+}
+
+/* Add child input */
+.add-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding-left: 40px; /* space to align with parent icon */
+}
+
+.add-child input {
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+}
+
+.add-child button {
+  padding: 4px 8px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}

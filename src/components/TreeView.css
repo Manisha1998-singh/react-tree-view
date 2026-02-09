@@ -1,0 +1,60 @@
+/* TreeView.css */
+
+/* Optional: Add hover effects for nodes */
+.tree-node {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.tree-node:hover {
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+}
+
+/* Node label styling */
+.node-label {
+  flex: 1;
+  cursor: pointer;
+  user-select: none;
+  padding-left: 4px;
+}
+
+/* Buttons */
+.node-button {
+  margin-left: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: #3b82f6; /* Tailwind blue-500 */
+}
+
+.node-button.delete {
+  color: #ef4444; /* Tailwind red-500 */
+}
+
+.node-button.add {
+  color: #10b981; /* Tailwind green-500 */
+}
+
+/* Input for add/edit */
+.node-input {
+  flex: 1;
+  padding: 2px 4px;
+  border: 1px solid #d1d5db; /* Tailwind gray-300 */
+  border-radius: 4px;
+}
+
+/* Indentation based on level */
+.tree-children {
+  margin-left: 16px; /* Each level indents 16px */
+}
+
+/* Expand/Collapse arrow */
+.expand-icon {
+  cursor: pointer;
+  width: 16px;
+  display: inline-flex;
+  justify-content: center;
+  user-select: none;
+}
